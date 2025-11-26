@@ -1,8 +1,60 @@
 body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #7e7ecd;
+    margin: 0;
 }
 
-a {
-  color: #00B7FF;
+h1 {
+  color: #f0f0f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.eight-ball {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: black;
+    margin-bottom: 20px;
+}
+
+.answer-window {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px; 
+    height: 150px;
+    border-radius: 50%;
+    background-color: #000088; 
+    color: white;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.answer-text {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0; 
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #000088;
+    color: #f0f0f0;
+    border: 2px;
+    border-radius: 2px;
 }
